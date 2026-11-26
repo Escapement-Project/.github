@@ -36,8 +36,8 @@ measurements page after changing its template or data. `page/README.md` has the 
 For `mculink-stock-notes`, check that each observation identifies the firmware version and how it
 was observed. Keep the raw files unchanged.
 
-For `mculink-recordings`, check each recording's annotations against it, such as
-`tickwave annotations check gcc-swd-reads.tickwave gcc-swd-reads.annotations.toml`.
+For `mculink-recordings`, run `uv run python -I check.py`, which uses tickwave's command line to
+check that each recording carries the sidecar beside it and holds a current decode record.
 
 For `tickwave`, run `cargo fmt --check`, `cargo clippy --workspace --all-targets -- -D warnings`
 and `cargo test --workspace`, then `npm run check` in `web/`, which needs the two WASM builds first.
