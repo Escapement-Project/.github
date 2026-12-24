@@ -2,8 +2,9 @@
 
 This guide applies to every repository in the Escapement Project: `mculink-verge`, `verge-probe`,
 `verge`, `mculink-bench`, `mculink-stock-notes`, `mculink-recordings`, `tickwave`,
-`escapement-project.github.io` and this one, `.github`. Each README lists the repository's build
-steps and checks. verge keeps its checks in its CONTRIBUTING.md.
+`escapement-project.github.io` and this one, `.github`. Each README says how to build
+the repository and how to check it, except that `mculink-verge` has its checks in TESTING.md and
+`verge` in CONTRIBUTING.md.
 
 ## Issues
 
