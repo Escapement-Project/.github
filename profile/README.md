@@ -5,8 +5,9 @@ We make open source tools for debugging microcontrollers.
 **[Verge](https://escapement-project.github.io/verge/)** is firmware for NXP's MCU-Link and MCU-Link
 Pro debug probes. It replaces NXP's own, and works with debuggers that support CMSIS-DAP probes,
 such as probe-rs, OpenOCD and pyOCD. It reads and writes your chip's memory [up to three times as
-fast](https://escapement-project.github.io/verge/measurements/). You can put NXP's firmware back
-whenever you like.
+fast](https://escapement-project.github.io/verge/measurements/). On a Pro, it can also [measure the
+current your board draws](https://escapement-project.github.io/verge/docs/measure-current/). You can
+put NXP's firmware back whenever you like.
 
 To try it, download [verge](https://github.com/Escapement-Project/verge/releases/latest), plug your
 probe in and run `verge update`. [Install
