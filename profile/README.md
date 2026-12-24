@@ -54,7 +54,7 @@ sigrok or VCD, in your browser and without an upload.
 
 ## Repositories
 
-| | |
+| Repository | What it is |
 |---|---|
 | [verge](https://github.com/Escapement-Project/verge) | The command-line tool and desktop app that install, update and control Verge. |
 | [mculink-verge](https://github.com/Escapement-Project/mculink-verge) | Verge, the firmware. |
